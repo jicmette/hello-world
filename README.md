@@ -6,7 +6,7 @@ This software is a simple console application that greets the user by name. It d
 
 The purpose of this software is to set up and validate my complete development environment. This includes initializing a project, writing code, tracking it with Git, publishing it to a public GitHub repository, and documenting the process.
 
-[Software Demo Video](Video to be added tomorrow.)
+[Software Demo Video](https://youtu.be/A-C_vI9YL20)
 
 # Development Environment
 
